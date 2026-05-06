@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo Dinamo Commissioning · Veinte años en obra. Hoy, garantizando su desempeño.</title>
+<meta name="description" content="Firma costarricense especializada en commissioning electromecánico. ASHRAE, NETA, NFPA, LEED. ISO 9001 e ISO 14000.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon_32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/favicon_192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════════
+     NAVBAR — logo grande (h=56px)
+     ════════════════════════════════════════════════════════════ -->
+<nav class="nav dark">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo-light.png" alt="Grupo Dinamo Commissioning" class="logo-on-light">
+      <img src="logo-dark.png" alt="Grupo Dinamo Commissioning" class="logo-on-dark">
+      <div class="nav-cfia">
+        <span class="label" data-es="CFIA Reg." data-en="CFIA Reg.">CFIA Reg.</span>
+        <span class="value">06567</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="active" data-es="Inicio" data-en="Home">Inicio</a></li>
+      <li><a href="servicios.html" data-es="Servicios" data-en="Services">Servicios</a></li>
+      <li><a href="sectores.html" data-es="Sectores" data-en="Sectors">Sectores</a></li>
+      <li><a href="nosotros.html" data-es="Nosotros" data-en="About">Nosotros</a></li>
+      <li><a href="contacto.html" data-es="Contacto" data-en="Contact">Contacto</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <button data-lang="es" class="active">ES</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a href="contacto.html" class="btn btn-primary" data-es="Hablemos →" data-en="Let's talk →">Hablemos →</a>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════════════════════
+     HERO — CITA GIGANTE de los socios como protagonista
+     Diseño inspirado en la pág. 5 del Perfil Empresarial PDF
+     ════════════════════════════════════════════════════════════ -->
+<section class="hero dark-ctx grid-bg dark" style="min-height: 100vh; padding-top: calc(var(--nav-h) + 80px); padding-bottom: 80px; display: flex; align-items: center;">
+  <div class="hero-frame"></div>
+  <div class="hero-corner tl"></div>
+  <div class="hero-corner tr"></div>
+  <div class="hero-corner bl"></div>
+  <div class="hero-corner br"></div>
+
+  <div class="container" style="position: relative; z-index: 2; width: 100%;">
+
+    <!-- Eyebrow centrado arriba -->
+    <div class="reveal" style="display: flex; justify-content: center; margin-bottom: 56px;">
+      <span class="eyebrow"><span class="ref">// 001</span> <span data-es="Una palabra de nuestros socios" data-en="A word from our partners">Una palabra de nuestros socios</span></span>
+    </div>
+
+    <!-- Comilla GIGANTE roja + cita (layout grid: comilla | texto) -->
+    <div class="reveal delay-1" style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: start; padding: 0 40px;">
+
+      <!-- Comilla gigante izquierda — columna propia, no se superpone -->
+      <span aria-hidden="true" style="font-family: Georgia, 'Times New Roman', serif; font-size: clamp(140px, 16vw, 240px); font-weight: 700; line-height: 0.85; color: var(--red); letter-spacing: -0.02em; user-select: none; align-self: start; margin-top: -20px;">&ldquo;</span>
+
+      <!-- Cita destacada -->
+      <blockquote style="font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 4.4vw, 64px); line-height: 1.12; letter-spacing: -0.025em; color: var(--white); text-align: left; margin: 0; padding-top: 24px; position: relative;">
+        <span data-es="Conocemos los sistemas <span style='color: var(--red)'>desde adentro.</span> Por eso garantizamos que operen <span style='color: var(--red)'>como fueron diseñados.</span>"
+              data-en="We know systems <span style='color: var(--red)'>from the inside.</span> That's why we guarantee they operate <span style='color: var(--red)'>as designed.</span>">
+          Conocemos los sistemas <span style="color: var(--red)">desde adentro.</span> Por eso garantizamos que operen <span style="color: var(--red)">como fueron diseñados.</span>
+        </span>
+
+        <!-- Comilla de cierre, alineada al final del texto -->
+        <span aria-hidden="true" style="display: inline-block; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(80px, 9vw, 140px); font-weight: 700; line-height: 0; color: var(--red); letter-spacing: -0.02em; user-select: none; vertical-align: -0.45em; margin-left: 12px;">&rdquo;</span>
+      </blockquote>
+    </div>
+
+    <!-- Firma debajo, alineada a la derecha -->
+    <div class="reveal delay-2" style="max-width: 1180px; margin: 96px auto 0 auto; padding: 0 80px; display: flex; justify-content: flex-end;">
+      <div style="text-align: right;">
+        <div style="display: flex; align-items: center; justify-content: flex-end; gap: 16px; margin-bottom: 16px;">
+          <span style="height: 1.5px; width: 80px; background: var(--white); display: inline-block;"></span>
+          <span class="label-mono" style="color: var(--gray-400);" data-es="Firma" data-en="Signed">Firma</span>
+        </div>
+        <p style="font-family: var(--font-display); font-size: 22px; font-weight: 700; letter-spacing: -0.015em; color: var(--white); margin: 0 0 6px 0;" data-es="Los Socios" data-en="The Partners">Los Socios</p>
+        <p style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gray-500); margin: 0;">Grupo Dinamo Commissioning · Costa Rica · 2026</p>
+      </div>
+    </div>
+
+    <!-- CTA discreto al pie -->
+    <div class="reveal delay-3" style="display: flex; justify-content: center; gap: 14px; margin-top: 72px; flex-wrap: wrap;">
+      <a href="nosotros.html" class="btn btn-primary" data-es="Conocer la firma →" data-en="Meet the firm →">Conocer la firma →</a>
+      <a href="contacto.html" class="btn btn-outline-light" data-es="Hablemos" data-en="Let's talk">Hablemos</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     SUB-HERO — Logo + tagline + datasheet (segundo fold)
+     ════════════════════════════════════════════════════════════ -->
+<section class="dark-ctx" style="background: var(--black-soft); padding: 120px 0; border-top: 1px solid var(--gray-800); border-bottom: 1px solid var(--gray-800);">
+  <div class="container">
+    <div class="hero-grid-layout reveal">
+      <div class="hero-main">
+        <span class="eyebrow"><span class="ref">// 002</span> <span data-es="Perfil ejecutivo · 2026" data-en="Executive profile · 2026">Perfil ejecutivo · 2026</span></span>
+
+        <!-- LOGO XL -->
+        <div class="hero-logo">
+          <img src="logo-dark.png" alt="Grupo Dinamo Commissioning">
+        </div>
+
+        <h1 class="hero-tagline" style="margin-top: 24px;" data-es="Veinte años en obra. Hoy, <span class='red'>garantizando su desempeño.</span>"
+            data-en="Twenty years on site. Today, <span class='red'>guaranteeing performance.</span>">
+          Veinte años en obra. Hoy, <span class="red">garantizando su desempeño.</span>
+        </h1>
+
+        <p class="lead" data-es="Firma costarricense especializada en commissioning electromecánico. Validamos, probamos y garantizamos que las instalaciones operen como fueron diseñadas. Metodología ASHRAE · NETA · NFPA."
+           data-en="Costa Rican firm specialized in electromechanical commissioning. We validate, test, and guarantee that installations operate as designed. ASHRAE · NETA · NFPA methodology.">
+          Firma costarricense especializada en commissioning electromecánico. Validamos, probamos y garantizamos que las instalaciones operen como fueron diseñadas. Metodología ASHRAE · NETA · NFPA.
+        </p>
+
+        <div class="hero-actions">
+          <a href="servicios.html" class="btn btn-primary" data-es="Ver servicios →" data-en="See services →">Ver servicios →</a>
+          <a href="contacto.html" class="btn btn-outline-light" data-es="Conversemos" data-en="Get in touch">Conversemos</a>
+        </div>
+      </div>
+
+      <aside class="hero-datasheet">
+        <div class="hero-datasheet-header">
+          <h4 data-es="Especificaciones" data-en="Specifications">Especificaciones</h4>
+          <span class="doc-num">DOC-2026-001</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label" data-es="Trayectoria" data-en="Track record">Trayectoria</span>
+          <span class="spec-value"><span class="red">+400</span> proyectos</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label" data-es="Área intervenida" data-en="Area covered">Área intervenida</span>
+          <span class="spec-value">+1M m²</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label" data-es="Experiencia" data-en="Experience">Experiencia</span>
+          <span class="spec-value">+20 años</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label" data-es="Certificaciones" data-en="Certifications">Certificaciones</span>
+          <span class="spec-value">ISO 9001 · 14000</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label" data-es="Marco normativo" data-en="Standards">Marco normativo</span>
+          <span class="spec-value"><span class="orange">ASHRAE · NETA · NFPA</span></span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label" data-es="Sectores" data-en="Sectors">Sectores</span>
+          <span class="spec-value">9</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label" data-es="Niveles de Cx" data-en="Cx levels">Niveles de Cx</span>
+          <span class="spec-value">L0 — L5</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     TICKER NORMATIVO
+     ════════════════════════════════════════════════════════════ -->
+<div class="ticker dark-ctx">
+  <div class="ticker-track">
+    <span class="ticker-item">ASHRAE Guideline 0</span>
+    <span class="ticker-item">NETA ATS / MTS</span>
+    <span class="ticker-item">NFPA 3 · 4 · 13 · 70 · 72</span>
+    <span class="ticker-item">USGBC LEED v4.1</span>
+    <span class="ticker-item">IEEE 141 · 142 · 242</span>
+    <span class="ticker-item">CFIA Reg. 06567</span>
+    <span class="ticker-item">ISO 9001 · 14000</span>
+    <!-- Repetido para loop -->
+    <span class="ticker-item">ASHRAE Guideline 0</span>
+    <span class="ticker-item">NETA ATS / MTS</span>
+    <span class="ticker-item">NFPA 3 · 4 · 13 · 70 · 72</span>
+    <span class="ticker-item">USGBC LEED v4.1</span>
+    <span class="ticker-item">IEEE 141 · 142 · 242</span>
+    <span class="ticker-item">CFIA Reg. 06567</span>
+    <span class="ticker-item">ISO 9001 · 14000</span>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SERVICIOS — Data table
+     ════════════════════════════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow" data-es="<span class='ref'>// 003</span> Qué hacemos" data-en="<span class='ref'>// 003</span> What we do">
+        <span class="ref">// 003</span> Qué hacemos
+      </span>
+      <h2 data-es="Servicios de commissioning." data-en="Commissioning services.">Servicios de commissioning.</h2>
+      <p class="lead" data-es="Cuatro líneas de servicio que cubren el ciclo completo de validación electromecánica."
+         data-en="Four service lines covering the full electromechanical validation cycle.">
+        Cuatro líneas de servicio que cubren el ciclo completo de validación electromecánica.
+      </p>
+    </div>
+
+    <table class="data-table reveal">
+      <thead>
+        <tr>
+          <th data-es="Cód." data-en="Code">Cód.</th>
+          <th data-es="Servicio" data-en="Service">Servicio</th>
+          <th data-es="Descripción" data-en="Description">Descripción</th>
+          <th data-es="Normativa" data-en="Standard">Normativa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="col-num">01</td>
+          <td class="col-title">Cx Agent</td>
+          <td class="col-desc" data-es="Representamos al propietario. Validamos diseño, supervisamos ejecución y entregamos certificación de aceptación final."
+              data-en="We represent the owner. We validate design, supervise execution, and deliver final acceptance certification.">
+            Representamos al propietario. Validamos diseño, supervisamos ejecución y entregamos certificación de aceptación final.
+          </td>
+          <td class="col-tag">ASHRAE Gdl. 0 / 1.1</td>
+        </tr>
+        <tr>
+          <td class="col-num">02</td>
+          <td class="col-title">Cx Specialist</td>
+          <td class="col-desc" data-es="Apoyamos al contratista principal en cumplir requisitos de Cx. Documentamos pruebas y respaldamos al constructor frente al CxA."
+              data-en="We support the main contractor in meeting Cx requirements. We document tests and back the builder before the CxA.">
+            Apoyamos al contratista principal en cumplir requisitos de Cx. Documentamos pruebas y respaldamos al constructor frente al CxA.
+          </td>
+          <td class="col-tag">ASHRAE Std. 202</td>
+        </tr>
+        <tr>
+          <td class="col-num">03</td>
+          <td class="col-title">Re-Commissioning</td>
+          <td class="col-desc" data-es="Validamos instalaciones existentes para optimizar consumo, identificar pérdidas energéticas y restaurar parámetros operativos."
+              data-en="We validate existing installations to optimize consumption, identify energy losses, and restore operating parameters.">
+            Validamos instalaciones existentes para optimizar consumo, identificar pérdidas energéticas y restaurar parámetros operativos.
+          </td>
+          <td class="col-tag">LEED v4.1</td>
+        </tr>
+        <tr>
+          <td class="col-num">04</td>
+          <td class="col-title" data-es="Pruebas dirigidas" data-en="Targeted testing">Pruebas dirigidas</td>
+          <td class="col-desc" data-es="Campañas de pruebas funcionales puntuales sobre sistemas o equipos específicos."
+              data-en="Targeted functional testing campaigns on specific systems or equipment.">
+            Campañas de pruebas funcionales puntuales sobre sistemas o equipos específicos.
+          </td>
+          <td class="col-tag">NETA · NFPA</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     NIVELES Cx — Spec cards L0-L5
+     ════════════════════════════════════════════════════════════ -->
+<section class="dark-ctx grid-bg dark">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow" data-es="<span class='ref'>// 004</span> Niveles de commissioning" data-en="<span class='ref'>// 004</span> Commissioning levels">
+        <span class="ref">// 004</span> Niveles de commissioning
+      </span>
+      <h2 data-es="Seis niveles, un mismo rigor." data-en="Six levels, one same rigor.">Seis niveles, un mismo rigor.</h2>
+      <p class="lead" data-es="El commissioning se ejecuta en seis niveles progresivos (L0–L5) reconocidos por ASHRAE, NETA y NFPA. Foco comercial L2–L5."
+         data-en="Commissioning runs across six progressive levels (L0–L5) recognized by ASHRAE, NETA, and NFPA. Commercial focus on L2–L5.">
+        El commissioning se ejecuta en seis niveles progresivos (L0–L5) reconocidos por ASHRAE, NETA y NFPA. Foco comercial L2–L5.
+      </p>
+    </div>
+
+    <div class="grid-3 reveal">
+      <div class="level-card">
+        <div class="level-code">L0</div>
+        <div class="level-name" data-es="Revisión de diseño" data-en="Design review">Revisión de diseño</div>
+        <p class="level-desc" data-es="Verificación de que el diseño cumple los requerimientos del propietario y la normativa antes de iniciar construcción."
+           data-en="Verifying that design meets owner requirements and regulations before construction.">
+          Verificación de que el diseño cumple los requerimientos del propietario y la normativa antes de iniciar construcción.
+        </p>
+      </div>
+      <div class="level-card">
+        <div class="level-code">L1</div>
+        <div class="level-name" data-es="Pruebas en fábrica" data-en="Factory tests">Pruebas en fábrica</div>
+        <p class="level-desc" data-es="Validación FAT de equipos críticos en planta del fabricante antes del envío a obra."
+           data-en="FAT validation of critical equipment at manufacturer's plant before shipment.">
+          Validación FAT de equipos críticos en planta del fabricante antes del envío a obra.
+        </p>
+      </div>
+      <div class="level-card">
+        <div class="level-code">L2</div>
+        <div class="level-name" data-es="Recepción en obra" data-en="On-site reception">Recepción en obra</div>
+        <p class="level-desc" data-es="Inspección de equipos a su llegada y verificación de instalación conforme a planos y especificación."
+           data-en="Inspection of equipment upon arrival and installation verification per drawings.">
+          Inspección de equipos a su llegada y verificación de instalación conforme a planos y especificación.
+        </p>
+      </div>
+      <div class="level-card">
+        <div class="level-code">L3</div>
+        <div class="level-name" data-es="Energización" data-en="Energization">Energización</div>
+        <p class="level-desc" data-es="Pruebas de pre-arranque, primer encendido, verificación de seguridad eléctrica y secuencia."
+           data-en="Pre-startup tests, first energization, electrical safety, and sequence verification.">
+          Pruebas de pre-arranque, primer encendido, verificación de seguridad eléctrica y secuencia.
+        </p>
+      </div>
+      <div class="level-card">
+        <div class="level-code">L4</div>
+        <div class="level-name" data-es="Funcionales" data-en="Functional">Funcionales</div>
+        <p class="level-desc" data-es="Validación del rendimiento de cada sistema bajo condiciones reales y carga progresiva."
+           data-en="Validation of each system's performance under real conditions and progressive load.">
+          Validación del rendimiento de cada sistema bajo condiciones reales y carga progresiva.
+        </p>
+      </div>
+      <div class="level-card">
+        <div class="level-code">L5</div>
+        <div class="level-name" data-es="Integración" data-en="Integration">Integración</div>
+        <p class="level-desc" data-es="Verificación del funcionamiento integrado entre sistemas y simulación de fallas."
+           data-en="Integrated cross-system verification and failure simulation.">
+          Verificación del funcionamiento integrado entre sistemas y simulación de fallas.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     STATS BAND
+     ════════════════════════════════════════════════════════════ -->
+<div class="stats-band reveal">
+  <div class="stat">
+    <span class="stat-label" data-es="Trayectoria" data-en="Track record">Trayectoria</span>
+    <div class="stat-value">+20</div>
+    <div class="stat-unit" data-es="Años en obra" data-en="Years on site">Años en obra</div>
+  </div>
+  <div class="stat">
+    <span class="stat-label" data-es="Proyectos" data-en="Projects">Proyectos</span>
+    <div class="stat-value"><span class="red">+400</span></div>
+    <div class="stat-unit" data-es="Electromecánicos" data-en="Electromechanical">Electromecánicos</div>
+  </div>
+  <div class="stat">
+    <span class="stat-label" data-es="Área intervenida" data-en="Area covered">Área intervenida</span>
+    <div class="stat-value">+1M</div>
+    <div class="stat-unit">m²</div>
+  </div>
+  <div class="stat">
+    <span class="stat-label" data-es="Certificaciones" data-en="Certifications">Certificaciones</span>
+    <div class="stat-value">ISO</div>
+    <div class="stat-unit">9001 · 14000</div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SECTORES — Grid 3x3
+     ════════════════════════════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow" data-es="<span class='ref'>// 005</span> Sectores atendidos" data-en="<span class='ref'>// 005</span> Sectors served">
+        <span class="ref">// 005</span> Sectores atendidos
+      </span>
+      <h2 data-es="Nueve sectores. Una metodología." data-en="Nine sectors. One methodology.">Nueve sectores. Una metodología.</h2>
+      <p class="lead" data-es="Cada sector tiene normativa, criticidad y cultura técnica propias; nuestra metodología se adapta sin perder rigor."
+         data-en="Each sector has its own regulations, criticality, and technical culture; our methodology adapts without losing rigor.">
+        Cada sector tiene normativa, criticidad y cultura técnica propias; nuestra metodología se adapta sin perder rigor.
+      </p>
+    </div>
+
+    <div class="sector-grid reveal">
+      <div class="sector-cell">
+        <span class="num">01</span>
+        <h3 data-es="Industria médica" data-en="Medical industry">Industria médica</h3>
+        <p class="desc">Edwards · Boston Scientific · Microvention · Smith & Nephew</p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">02</span>
+        <h3 data-es="Aeroportuario" data-en="Airport">Aeroportuario</h3>
+        <p class="desc">Aeris · AIJS · Avianca · Delta · JetBlue</p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">03</span>
+        <h3 data-es="Industrial" data-en="Industrial">Industrial</h3>
+        <p class="desc">Amazon · Bayer · HP · Mondelēz · Akamai</p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">04</span>
+        <h3 data-es="Zonas francas" data-en="Free trade zones">Zonas francas</h3>
+        <p class="desc" data-es="Coyol · Ultrapark · Zeta · operaciones bajo Régimen ZF" data-en="Coyol · Ultrapark · Zeta · FTZ operations">
+          Coyol · Ultrapark · Zeta · operaciones bajo Régimen ZF
+        </p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">05</span>
+        <h3 data-es="Hospitalario" data-en="Hospital">Hospitalario</h3>
+        <p class="desc">Hospital Nacional de Niños · CCSS · clínicas privadas</p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">06</span>
+        <h3 data-es="Corporativo" data-en="Corporate">Corporativo</h3>
+        <p class="desc">BAC Credomatic · Banco Nacional · Scotiabank · EY</p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">07</span>
+        <h3 data-es="Hotelero" data-en="Hospitality">Hotelero</h3>
+        <p class="desc">Marriott · Café Britt · cadenas internacionales</p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">08</span>
+        <h3 data-es="Educativo" data-en="Education">Educativo</h3>
+        <p class="desc">UNA · Colegio Blue Valley · campus universitarios</p>
+      </div>
+      <div class="sector-cell">
+        <span class="num">09</span>
+        <h3 data-es="Retail" data-en="Retail">Retail</h3>
+        <p class="desc">Walmart · Cinépolis · centros comerciales</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     CTA FINAL
+     ════════════════════════════════════════════════════════════ -->
+<section class="dark-ctx grid-bg dark">
+  <div class="container">
+    <div class="section-header center reveal">
+      <span class="eyebrow" data-es="<span class='ref'>// 006</span> Próximo paso" data-en="<span class='ref'>// 006</span> Next step">
+        <span class="ref">// 006</span> Próximo paso
+      </span>
+      <h2 data-es="Cuéntenos sobre su proyecto." data-en="Tell us about your project.">Cuéntenos sobre su proyecto.</h2>
+      <p class="lead" data-es="Cada proyecto comienza con una conversación. Los socios acompañan personalmente cada validación que firmamos."
+         data-en="Every project begins with a conversation. Our partners personally accompany every validation we sign.">
+        Cada proyecto comienza con una conversación. Los socios acompañan personalmente cada validación que firmamos.
+      </p>
+      <div class="hero-actions" style="justify-content:center;">
+        <a href="contacto.html" class="btn btn-primary" data-es="Hablemos →" data-en="Let's talk →">Hablemos →</a>
+        <a href="servicios.html" class="btn btn-outline-light" data-es="Ver servicios" data-en="See services">Ver servicios</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     FOOTER — Letterhead style
+     ════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="logo-dark.png" alt="Grupo Dinamo Commissioning">
+        <p class="tagline" data-es="Veinte años en obra. Hoy, garantizando su desempeño."
+           data-en="Twenty years on site. Today, guaranteeing performance.">
+          Veinte años en obra. Hoy, garantizando su desempeño.
+        </p>
+        <div class="meta" data-es="Commissioning · Electromecánico" data-en="Commissioning · Electromechanical">
+          Commissioning · Electromecánico
+        </div>
+        <div class="reg">CFIA REG. 06567 · COSTA RICA</div>
+      </div>
+      <div class="footer-col">
+        <h4 data-es="Navegación" data-en="Navigation">Navegación</h4>
+        <ul>
+          <li><a href="index.html" data-es="Inicio" data-en="Home">Inicio</a></li>
+          <li><a href="servicios.html" data-es="Servicios" data-en="Services">Servicios</a></li>
+          <li><a href="sectores.html" data-es="Sectores" data-en="Sectors">Sectores</a></li>
+          <li><a href="nosotros.html" data-es="Nosotros" data-en="About">Nosotros</a></li>
+          <li><a href="contacto.html" data-es="Contacto" data-en="Contact">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-es="Servicios" data-en="Services">Servicios</h4>
+        <ul>
+          <li><a href="servicios.html#cx-agent">Cx Agent</a></li>
+          <li><a href="servicios.html#cx-specialist">Cx Specialist</a></li>
+          <li><a href="servicios.html#re-commissioning">Re-Commissioning</a></li>
+          <li><a href="servicios.html#pruebas" data-es="Pruebas dirigidas" data-en="Targeted testing">Pruebas dirigidas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-es="Contacto" data-en="Contact">Contacto</h4>
+        <ul>
+          <li><a href="mailto:info@dinamocr.com">info@dinamocr.com</a></li>
+          <li><a href="tel:+50640341506">+506 4034 1506</a></li>
+          <li><a href="https://wa.me/50640341506">WhatsApp</a></li>
+          <li data-es="Alajuela, Costa Rica" data-en="Alajuela, Costa Rica">Alajuela, Costa Rica</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-norms">
+      <div class="norm"><strong>ISO 9001</strong> · 14000</div>
+      <div class="norm"><strong>ASHRAE</strong> Guideline 0 / 1.1 / Std 202</div>
+      <div class="norm"><strong>NETA</strong> ATS / MTS</div>
+      <div class="norm"><strong>NFPA</strong> 3 · 4 · 13 · 70 · 72</div>
+      <div class="norm"><strong>IEEE</strong> 141 · 142 · 242</div>
+      <div class="norm"><strong>USGBC</strong> LEED v4.1</div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Grupo Dinamo Commissioning</span>
+      <span>www.dinamocr.com</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/50640341506" class="wa-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.768.967-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
